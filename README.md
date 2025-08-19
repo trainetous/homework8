@@ -19,7 +19,6 @@ python scripts/3_generate_playbook.py --domain xkcd12345.net
 
 4. Structure
 .
-├── dga_dataset_train.csv
 ├── logs
 ├── model
 │   └── DGA_Leader.zip
@@ -27,5 +26,9 @@ python scripts/3_generate_playbook.py --domain xkcd12345.net
 ├── requirements.txt
 ├── scripts
 │   ├── 1_train_and_export.py
-│   └── 2_analyze_domain.py
+│   ├── 2_analyze_domain.py
+│   ├── dga_dataset_train.csv
+│   └── model
+│       ├── DGA_Leader.zip
+│       └── temp
 └── TESTING.md
