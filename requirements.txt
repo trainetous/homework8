@@ -1,0 +1,5 @@
+h2o==3.46.0.7
+numpy==1.26.4
+aiohttp==3.9.3
+python-dotenv==1.0.0
+ruff==0.3.0
